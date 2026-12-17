@@ -28,3 +28,25 @@ int main(){
 
     return 0;
 }
+
+
+//? LINEAR SEARCH IN VECTORS
+
+/*#include <iostream>
+#include <vector>
+using namespace std;
+
+int main(){
+    vector <int> vec={1,3,5,4,6};
+    int n;
+    cout<<"which value you want to check inside vector ? "<<endl;
+    cin>>n;
+    for(int i=0;i<vec.size();i++){
+        if(vec[i]==n){
+            cout<<"index of "<<n<<" is "<<i<<endl;
+            return 0;
+        }
+    }
+    cout<<"The number "<<n<<" isn't in vector"<<endl;
+    return 0;
+}*/

@@ -142,3 +142,53 @@
 //     unique(array1,6,array2,4);
 //     return 0;
 // }
+
+//? LINEAR SEARCH IN VECTORS
+
+/*#include <iostream>
+#include <vector>
+using namespace std;
+
+int main(){
+    vector <int> vec={1,3,5,4,6};
+    int n;
+    cout<<"which value you want to check inside vector ? "<<endl;
+    cin>>n;
+    for(int i=0;i<vec.size();i++){
+        if(vec[i]==n){
+            cout<<"index of "<<n<<" is "<<i<<endl;
+            return 0;
+        }
+    }
+    cout<<"The number "<<n<<" isn't in vector"<<endl;
+    return 0;
+}*/
+
+//# Reverse operation in vector
+#include <iostream>
+#include <vector>
+using namespace std;
+
+vector <int> reverseOp(vector<int> &nums){
+
+    int start=0;
+    int end=(nums.size()-1);
+    while(start<=end){
+        swap(nums[start],nums[end]);
+        start++;
+        end--;
+
+    }
+    return nums;
+}
+
+int main(){
+    vector<int> vec={1,2,3,4,5,6};
+
+    reverseOp(vec);
+
+    for(int i:vec){
+        cout<<i<<endl;
+    }
+
+}

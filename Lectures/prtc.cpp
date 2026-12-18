@@ -185,7 +185,7 @@ vector <int> reverseOp(vector<int> &nums){
 int main(){
     vector<int> vec={1,2,3,4,5,6};
 
-    reverseOp(vec);
+    vector<int> vec2=reverseOp(vec);
 
     for(int i:vec){
         cout<<i<<endl;

@@ -27,9 +27,9 @@ public:
 };
 
 
-//# BETTER APPROACH --> using bitwise XOR
+//# OPTIMAL APPROACH --> using bitwise XOR
 
-/* #include <vector>
+ #include <vector>
 using namespace std;
 
 class Solution {
@@ -43,4 +43,4 @@ public:
         
         
     }
-};*/
+};

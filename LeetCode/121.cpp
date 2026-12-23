@@ -66,3 +66,5 @@ public:
 
     }
 };
+
+//? we can also use TWO POINTER APPROACH-SAME DIRECTION

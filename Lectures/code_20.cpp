@@ -1,0 +1,1 @@
+//*Single Element In A Sorted Array --> LeetCode 540
